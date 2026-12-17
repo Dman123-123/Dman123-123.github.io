@@ -1,0 +1,7 @@
+/* Means css applies to everything on my site */
+* {
+    background-color: #eef2f5;
+    color: #25354a;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
